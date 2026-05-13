@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber">#BA7517</color>
+    <color name="amber_bg">#FDF5E4</color>
+    <color name="amber_dark">#412402</color>
+    <color name="amber_light">#FAEEDA</color>
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F5F0E8</color>
+    <color name="divider">#E8DDD0</color>
+    <color name="error">#C0392B</color>
+    <color name="error_bg">#FDF0EE</color>
+    <color name="text_primary">#1A1008</color>
+    <color name="text_secondary">#6B5B45</color>
+    <color name="text_tertiary">#A0907A</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Libraria</string>
+    <string name="firebase_database_url" translatable="false">https://libraria-16b21-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">766869141660</string>
+    <string name="google_api_key" translatable="false">AIzaSyCUtO51_ufB5S6L5IUTr5CxDm3iUchvccM</string>
+    <string name="google_app_id" translatable="false">1:766869141660:android:7b402f48b8854074dfd559</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCUtO51_ufB5S6L5IUTr5CxDm3iUchvccM</string>
+    <string name="google_storage_bucket" translatable="false">libraria-16b21.firebasestorage.app</string>
+    <string name="project_id" translatable="false">libraria-16b21</string>
+    <style name="Theme.Libraria" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/amber</item>
+        <item name="colorPrimaryVariant">@color/amber_dark</item>
+        <item name="colorOnPrimary">@color/amber_light</item>
+        <item name="colorSurface">@color/bg_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/bg_secondary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Widget.Libraria.ChipButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/amber_dark</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="android:textSize">13sp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+    </style>
+    <style name="Widget.Libraria.DangerButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/error</item>
+        <item name="strokeColor">@color/error</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Widget.Libraria.InputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/divider</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+    </style>
+    <style name="Widget.Libraria.PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/amber</item>
+        <item name="android:textColor">@color/amber_light</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    <style name="Widget.Libraria.SecondaryButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/amber_dark</item>
+        <item name="strokeColor">@color/amber</item>
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Widget.Libraria.TabButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="rippleColor">@color/amber_light</item>
+        <item name="cornerRadius">9dp</item>
+    </style>
+</resources>

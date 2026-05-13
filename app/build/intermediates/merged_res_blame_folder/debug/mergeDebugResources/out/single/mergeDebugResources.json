@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_dialog_edit_book.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\dialog_edit_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_tab_container.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_tab_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_library.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_library.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_av_4.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\av_4.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_upload.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_upload.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_chip_format.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_chip_format.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_chat.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_av_1.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\av_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_item_account.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_text_reader.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_text_reader.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_item_chat_other.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_chat_other.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_av_3.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\av_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "com.libraria.app-debug-55:/layout_activity_profile.xml.flat",
+        "source": "com.libraria.app-main-57:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_dialog_account_switcher.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\dialog_account_switcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_avatar_large.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_avatar_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_bubble_other.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_bubble_other.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_bg_bubble_me.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\bg_bubble_me.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\drawable_av_2.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\drawable\\av_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_item_book.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_dialog_avatar_picker.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\dialog_avatar_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_activity_book_detail.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_book_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-debug-55:\\layout_item_chat_me.xml.flat",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_chat_me.xml"
+    }
+]

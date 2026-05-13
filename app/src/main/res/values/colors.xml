@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand amber -->
+    <color name="amber">#BA7517</color>
+    <color name="amber_dark">#412402</color>
+    <color name="amber_light">#FAEEDA</color>
+    <color name="amber_bg">#FDF5E4</color>
+
+    <!-- Backgrounds -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F5F0E8</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1008</color>
+    <color name="text_secondary">#6B5B45</color>
+    <color name="text_tertiary">#A0907A</color>
+
+    <!-- UI -->
+    <color name="divider">#E8DDD0</color>
+    <color name="error">#C0392B</color>
+    <color name="error_bg">#FDF0EE</color>
+</resources>

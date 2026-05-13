@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.libraria.app-merged_res-43:/drawable_bg_search.xml.flat",
+        "source": "com.libraria.app-main-45:/drawable/bg_search.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_activity_profile.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_item_book.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/item_book.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_activity_text_reader.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/activity_text_reader.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_activity_book_detail.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/xml_file_paths.xml.flat",
+        "source": "com.libraria.app-main-45:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/drawable_bg_tab_container.xml.flat",
+        "source": "com.libraria.app-main-45:/drawable/bg_tab_container.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/drawable_bg_avatar.xml.flat",
+        "source": "com.libraria.app-main-45:/drawable/bg_avatar.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_activity_auth.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/drawable_bg_chip_format.xml.flat",
+        "source": "com.libraria.app-main-45:/drawable/bg_chip_format.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/drawable_bg_avatar_large.xml.flat",
+        "source": "com.libraria.app-main-45:/drawable/bg_avatar_large.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_activity_upload.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/activity_upload.xml"
+    },
+    {
+        "merged": "com.libraria.app-merged_res-43:/layout_activity_library.xml.flat",
+        "source": "com.libraria.app-main-45:/layout/activity_library.xml"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/activity_library.xml",
+        "source": "com.libraria.app-main-45:/layout/activity_library.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/activity_text_reader.xml",
+        "source": "com.libraria.app-main-45:/layout/activity_text_reader.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/activity_upload.xml",
+        "source": "com.libraria.app-main-45:/layout/activity_upload.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/activity_book_detail.xml",
+        "source": "com.libraria.app-main-45:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/item_book.xml",
+        "source": "com.libraria.app-main-45:/layout/item_book.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/activity_profile.xml",
+        "source": "com.libraria.app-main-45:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-42:/layout/activity_auth.xml",
+        "source": "com.libraria.app-main-45:/layout/activity_auth.xml"
+    }
+]

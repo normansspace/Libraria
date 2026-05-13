@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://libraria-16b21-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">766869141660</string>
+    <string name="google_api_key" translatable="false">AIzaSyCUtO51_ufB5S6L5IUTr5CxDm3iUchvccM</string>
+    <string name="google_app_id" translatable="false">1:766869141660:android:7b402f48b8854074dfd559</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCUtO51_ufB5S6L5IUTr5CxDm3iUchvccM</string>
+    <string name="google_storage_bucket" translatable="false">libraria-16b21.firebasestorage.app</string>
+    <string name="project_id" translatable="false">libraria-16b21</string>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "766869141660",
+    "firebase_url": "https://libraria-16b21-default-rtdb.firebaseio.com",
+    "project_id": "libraria-16b21",
+    "storage_bucket": "libraria-16b21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766869141660:android:7b402f48b8854074dfd559",
+        "android_client_info": {
+          "package_name": "com.libraria.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUtO51_ufB5S6L5IUTr5CxDm3iUchvccM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

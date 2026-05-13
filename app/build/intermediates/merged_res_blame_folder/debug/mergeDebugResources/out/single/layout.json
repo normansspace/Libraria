@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_auth.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_upload.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_upload.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\dialog_account_switcher.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\dialog_account_switcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_book_detail.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_book_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_library.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_library.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_chat.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\dialog_avatar_picker.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\dialog_avatar_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_text_reader.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_text_reader.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\item_chat_me.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_chat_me.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\item_chat_other.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_chat_other.xml"
+    },
+    {
+        "merged": "com.libraria.app-mergeDebugResources-54:/layout/activity_profile.xml",
+        "source": "com.libraria.app-main-57:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\dialog_edit_book.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\dialog_edit_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\item_book.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-mergeDebugResources-54:\\layout\\item_account.xml",
+        "source": "C:\\Users\\LF280\\.gradle\\daemon\\9.0.0\\com.libraria.app-main-57:\\layout\\item_account.xml"
+    }
+]

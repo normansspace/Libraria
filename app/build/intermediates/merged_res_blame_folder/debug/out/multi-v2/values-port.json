@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.libraria.app-mergeDebugResources-41:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\LF280\\.gradle\\caches\\9.0.0\\transforms\\f4a3f2576407b8fb2ba3c02f3a6e0192\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

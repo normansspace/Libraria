@@ -1,0 +1,58 @@
+com.libraria.app-lifecycle-viewmodel-2.7.0-0 C:\Users\LF280\.gradle\caches\9.0.0\transforms\005f18dd9f081fb3e045fdb8d4b69153\transformed\lifecycle-viewmodel-2.7.0\res
+com.libraria.app-drawerlayout-1.1.1-1 C:\Users\LF280\.gradle\caches\9.0.0\transforms\03f6b6eabab73a63c5cd82b13067f536\transformed\drawerlayout-1.1.1\res
+com.libraria.app-browser-1.4.0-2 C:\Users\LF280\.gradle\caches\9.0.0\transforms\0997f0ea5d2f917d489b53accc8ab5b0\transformed\browser-1.4.0\res
+com.libraria.app-lifecycle-livedata-core-2.7.0-3 C:\Users\LF280\.gradle\caches\9.0.0\transforms\10062c089f160cb86960a92d5db05991\transformed\lifecycle-livedata-core-2.7.0\res
+com.libraria.app-annotation-experimental-1.5.0-4 C:\Users\LF280\.gradle\caches\9.0.0\transforms\155650e38400f8c03a0e8113106dfca7\transformed\annotation-experimental-1.5.0\res
+com.libraria.app-viewpager2-1.1.0-beta02-5 C:\Users\LF280\.gradle\caches\9.0.0\transforms\194ce85fcf5503c94d52201524d43674\transformed\viewpager2-1.1.0-beta02\res
+com.libraria.app-emoji2-views-helper-1.2.0-6 C:\Users\LF280\.gradle\caches\9.0.0\transforms\1febdb7bdde60e5bf247f0a71746df13\transformed\emoji2-views-helper-1.2.0\res
+com.libraria.app-lifecycle-viewmodel-ktx-2.7.0-7 C:\Users\LF280\.gradle\caches\9.0.0\transforms\2391818b6e8fe66ca758e128a594ba3c\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.libraria.app-core-1.15.0-8 C:\Users\LF280\.gradle\caches\9.0.0\transforms\2e6d921c26f87fffe900c5ae5925ff3e\transformed\core-1.15.0\res
+com.libraria.app-datastore-preferences-release-9 C:\Users\LF280\.gradle\caches\9.0.0\transforms\3313c17416c0252d61d62d6129124369\transformed\datastore-preferences-release\res
+com.libraria.app-security-crypto-1.1.0-alpha06-10 C:\Users\LF280\.gradle\caches\9.0.0\transforms\33e9ab3435a8e817e7348f097c1876e4\transformed\security-crypto-1.1.0-alpha06\res
+com.libraria.app-savedstate-ktx-1.2.1-11 C:\Users\LF280\.gradle\caches\9.0.0\transforms\377111851857969f44f582003468f9e7\transformed\savedstate-ktx-1.2.1\res
+com.libraria.app-core-common-2.0.3-12 C:\Users\LF280\.gradle\caches\9.0.0\transforms\3a0201ebee3d59d09aea3f346b774458\transformed\core-common-2.0.3\res
+com.libraria.app-activity-1.8.2-13 C:\Users\LF280\.gradle\caches\9.0.0\transforms\3ea292a77b6ba0334c530a0d6ec79c63\transformed\activity-1.8.2\res
+com.libraria.app-play-services-auth-21.1.1-14 C:\Users\LF280\.gradle\caches\9.0.0\transforms\41c813b747505c87fa8ad1d0ae27512f\transformed\play-services-auth-21.1.1\res
+com.libraria.app-lifecycle-livedata-2.7.0-15 C:\Users\LF280\.gradle\caches\9.0.0\transforms\4dfc10c21895c2aca46e594819215911\transformed\lifecycle-livedata-2.7.0\res
+com.libraria.app-lifecycle-process-2.7.0-16 C:\Users\LF280\.gradle\caches\9.0.0\transforms\56bc0feca0878d8062c44fef22b32085\transformed\lifecycle-process-2.7.0\res
+com.libraria.app-lifecycle-livedata-core-ktx-2.7.0-17 C:\Users\LF280\.gradle\caches\9.0.0\transforms\5bbec9bd18131489c2be7977d764764c\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.libraria.app-recyclerview-1.3.2-18 C:\Users\LF280\.gradle\caches\9.0.0\transforms\68635ecaca9c5a472d18ccd811c56141\transformed\recyclerview-1.3.2\res
+com.libraria.app-profileinstaller-1.3.0-19 C:\Users\LF280\.gradle\caches\9.0.0\transforms\6dcd991370ef05433f9d46623d8dc177\transformed\profileinstaller-1.3.0\res
+com.libraria.app-material-1.11.0-20 C:\Users\LF280\.gradle\caches\9.0.0\transforms\743d38c487aaa79b8127d249817c2860\transformed\material-1.11.0\res
+com.libraria.app-datastore-core-release-21 C:\Users\LF280\.gradle\caches\9.0.0\transforms\76854db14e204a7e9167656b028168fd\transformed\datastore-core-release\res
+com.libraria.app-datastore-preferences-core-release-22 C:\Users\LF280\.gradle\caches\9.0.0\transforms\7a2ad7e7a6649fa7da51f6e599d4d0b0\transformed\datastore-preferences-core-release\res
+com.libraria.app-lifecycle-livedata-ktx-2.7.0-23 C:\Users\LF280\.gradle\caches\9.0.0\transforms\7c645a851b5c0ebf5e2639bb21506b2f\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.libraria.app-emoji2-1.2.0-24 C:\Users\LF280\.gradle\caches\9.0.0\transforms\7c9545a42a0ba4ac6afe0bd4b5b988a1\transformed\emoji2-1.2.0\res
+com.libraria.app-customview-poolingcontainer-1.0.0-25 C:\Users\LF280\.gradle\caches\9.0.0\transforms\88dad7b1dc04187069c3c2d7c3bfe6d4\transformed\customview-poolingcontainer-1.0.0\res
+com.libraria.app-datastore-release-26 C:\Users\LF280\.gradle\caches\9.0.0\transforms\8e23bef783201092a7c08323dd18e811\transformed\datastore-release\res
+com.libraria.app-core-runtime-2.2.0-27 C:\Users\LF280\.gradle\caches\9.0.0\transforms\9b7027c75fd613da2963cc68f4885ea9\transformed\core-runtime-2.2.0\res
+com.libraria.app-appcompat-resources-1.6.1-28 C:\Users\LF280\.gradle\caches\9.0.0\transforms\a153e8d68fbc930969b1a777f5ce781c\transformed\appcompat-resources-1.6.1\res
+com.libraria.app-activity-ktx-1.8.2-29 C:\Users\LF280\.gradle\caches\9.0.0\transforms\a5094c08e7f892542ef572b780326026\transformed\activity-ktx-1.8.2\res
+com.libraria.app-firebase-common-22.0.1-30 C:\Users\LF280\.gradle\caches\9.0.0\transforms\a95b1250e9321d2619dd324548883c86\transformed\firebase-common-22.0.1\res
+com.libraria.app-constraintlayout-2.1.4-31 C:\Users\LF280\.gradle\caches\9.0.0\transforms\b12714ad33f82e175aba659edab10dd5\transformed\constraintlayout-2.1.4\res
+com.libraria.app-coordinatorlayout-1.1.0-32 C:\Users\LF280\.gradle\caches\9.0.0\transforms\b58dbbcd128aecf11c77461fe56dc084\transformed\coordinatorlayout-1.1.0\res
+com.libraria.app-cardview-1.0.0-33 C:\Users\LF280\.gradle\caches\9.0.0\transforms\b5cfc78dfae977d519049d42802221f1\transformed\cardview-1.0.0\res
+com.libraria.app-lifecycle-runtime-2.7.0-34 C:\Users\LF280\.gradle\caches\9.0.0\transforms\b62c417379883d1c1a1a5fe2ad85cfd4\transformed\lifecycle-runtime-2.7.0\res
+com.libraria.app-appcompat-1.6.1-35 C:\Users\LF280\.gradle\caches\9.0.0\transforms\b8e0d128f90692bf8bdc600faab38333\transformed\appcompat-1.6.1\res
+com.libraria.app-transition-1.2.0-36 C:\Users\LF280\.gradle\caches\9.0.0\transforms\be4c8425c0955d27cc38db2253f2ba58\transformed\transition-1.2.0\res
+com.libraria.app-biometric-1.1.0-37 C:\Users\LF280\.gradle\caches\9.0.0\transforms\bff8ac9cbc2cfffa08477269300bd676\transformed\biometric-1.1.0\res
+com.libraria.app-play-services-base-18.5.0-38 C:\Users\LF280\.gradle\caches\9.0.0\transforms\c1d4b015f1f8cfc1fa319a0e26f5f743\transformed\play-services-base-18.5.0\res
+com.libraria.app-room-ktx-2.8.4-39 C:\Users\LF280\.gradle\caches\9.0.0\transforms\cb1ffc4c0fb264c148f12eb4d6133eb1\transformed\room-ktx-2.8.4\res
+com.libraria.app-lifecycle-runtime-ktx-2.7.0-40 C:\Users\LF280\.gradle\caches\9.0.0\transforms\d6c6ff9b3c2fdf84a1e02560f7e54b2d\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.libraria.app-credentials-1.6.0-41 C:\Users\LF280\.gradle\caches\9.0.0\transforms\d90e4d1522efba1304e3ddea25e62879\transformed\credentials-1.6.0\res
+com.libraria.app-savedstate-1.2.1-42 C:\Users\LF280\.gradle\caches\9.0.0\transforms\da3b1a8d4f2666b75c1f7052856c0c0a\transformed\savedstate-1.2.1\res
+com.libraria.app-lifecycle-viewmodel-savedstate-2.7.0-43 C:\Users\LF280\.gradle\caches\9.0.0\transforms\dbe731247b08177df4df6be0f13edfb9\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.libraria.app-startup-runtime-1.1.1-44 C:\Users\LF280\.gradle\caches\9.0.0\transforms\dd40074634d161b30ea436093ef8de18\transformed\startup-runtime-1.1.1\res
+com.libraria.app-play-services-basement-18.9.0-45 C:\Users\LF280\.gradle\caches\9.0.0\transforms\e089feb9496be2cd0cc9a80bfb69af2e\transformed\play-services-basement-18.9.0\res
+com.libraria.app-fragment-1.5.7-46 C:\Users\LF280\.gradle\caches\9.0.0\transforms\ee93c5246b8c040cfdacee388fad7bf7\transformed\fragment-1.5.7\res
+com.libraria.app-tracing-1.2.0-47 C:\Users\LF280\.gradle\caches\9.0.0\transforms\f351b42e8094d7447bedb37c03f80c8a\transformed\tracing-1.2.0\res
+com.libraria.app-credentials-play-services-auth-1.6.0-48 C:\Users\LF280\.gradle\caches\9.0.0\transforms\faf0f63e840e7ec3e0df368929fc044b\transformed\credentials-play-services-auth-1.6.0\res
+com.libraria.app-core-ktx-1.15.0-49 C:\Users\LF280\.gradle\caches\9.0.0\transforms\fd0a77fd14e92ee7d7168e4ac172959d\transformed\core-ktx-1.15.0\res
+com.libraria.app-pngs-50 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\build\generated\res\pngs\debug
+com.libraria.app-res-51 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\build\generated\res\processDebugGoogleServices
+com.libraria.app-resValues-52 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\build\generated\res\resValues\debug
+com.libraria.app-packageDebugResources-53 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.libraria.app-packageDebugResources-54 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.libraria.app-debug-55 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.libraria.app-debug-56 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\src\debug\res
+com.libraria.app-main-57 C:\Users\LF280\Downloads\Libraria (1)\Libraria\app\src\main\res
